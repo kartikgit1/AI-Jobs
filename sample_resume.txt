@@ -1,0 +1,10 @@
+ALEX MORGAN — SAMPLE PROFILE (synthetic demo data)
+Data Analyst | Python | SQL | Power BI
+
+PROJECTS
+- Developed a sales performance dashboard using Power BI and SQL to monitor regional KPIs.
+- Analysed 12,000 synthetic transaction records and identified a 14% quarter-on-quarter increase in repeat purchases.
+- Built a Python forecasting prototype using pandas and scikit-learn to compare baseline model performance.
+
+EXPERIENCE
+- Conducted market research and synthesized competitor intelligence for a simulated retail strategy case.

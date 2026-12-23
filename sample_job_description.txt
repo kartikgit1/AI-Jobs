@@ -1,0 +1,2 @@
+Data Analyst Intern
+Requirements: Python, SQL, Excel, Power BI or Tableau, data cleaning, exploratory data analysis, statistics, dashboarding, stakeholder communication and market research. Responsibilities include analysing business data, tracking KPIs, identifying trends and presenting actionable insights.
