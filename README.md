@@ -173,5 +173,3 @@ Indian Institute of Technology, Ropar
 
 *CareerLens AI – Making resume evaluation more structured, explainable, and data-driven.*
 
-## Project ownership and truthful representation
-This package is an original implementation prepared as a portfolio prototype. Before listing it as a completed personal project, run it yourself, understand the code, test it on your own materials, make meaningful changes, and be prepared to explain design choices and limitations. Do not claim usage, accuracy, user counts, or performance metrics that you have not measured.
